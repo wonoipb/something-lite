@@ -1,0 +1,35 @@
+# Pilihan: semua baris MATI. Hapus tanda # di depan nama paket yang memang tidak Anda pakai.
+# Data di dalam aplikasi ikut hilang, jadi cadangkan dulu.
+
+# Aplikasi Xiaomi
+#com.miui.cleaner                       # Pembersih
+#com.miui.videoplayer                   # Mi Video
+#com.miui.player                        # Mi Music
+#com.mi.global.shop                     # Mi Store
+#com.miui.fm                            # Radio FM
+#com.miui.virtualsim                    # Mi Roaming
+#com.miui.huanji                        # Mi Mover
+#com.xiaomi.smarthome                   # Mi Home
+#com.duokan.phone.remotecontroller      # Mi Remote
+#com.android.thememanager               # Themes; menu ganti tema dan wallpaper bisa ikut hilang
+#com.mi.globalbrowser                   # Mi Browser; pasang browser lain dulu, bookmark ikut hilang
+
+# Sering menolak dihapus: kalau GAGAL, ulangi dengan --nonaktif
+#com.xiaomi.scanner                     # Scanner; pindai QR di Kamera bisa ikut mati
+#com.miui.compass                       # Kompas
+#com.miui.weather2                      # Cuaca
+#com.miui.notes                         # Notes; catatan bisa hilang
+#com.android.soundrecorder              # Perekam suara; rekaman bisa hilang
+
+# Aplikasi titipan
+#cn.wps.xiaomi.abroad.lite              # WPS penampil dokumen
+#cn.wps.moffice_eng                     # WPS Office
+#com.linkedin.android
+#com.microsoft.skydrive                 # OneDrive
+
+# Google
+#com.google.android.videos              # Google TV
+#com.google.android.apps.podcasts       # Google Podcasts, layanannya sudah tutup
+#com.google.android.apps.tachyon        # Meet
+#com.google.android.apps.subscriptions.red # Google One
+#com.google.android.apps.chromecast.app # Google Home

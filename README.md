@@ -26,6 +26,10 @@ Baru dicoba di Redmi Note 14 (Android 16) dan Redmi Note 11 (Android 13).
 
 Tidak ada wallpaper, widget, atau halaman tambahan: itu disengaja supaya ringan. Tidak memakai internet.
 
+## Bersihkan HP Xiaomi sekalian
+
+Launcher ini tidak menghapus aplikasi lain; Android tidak mengizinkannya. Untuk membuang iklan sistem, pelacak, dan aplikasi bawaan, pakai skrip di folder [bersihkan-hp](bersihkan-hp/) lewat komputer dan kabel USB, tanpa root.
+
 ## Build
 
 Butuh JDK 17 dan Android SDK.
@@ -42,4 +46,4 @@ Tes gestur di HP (`app/src/androidTest`) sudah ditulis tetapi belum pernah dijal
 
 ## Lisensi
 
-[MIT](LICENSE)
+[MIT](LICENSE). Folder `bersihkan-hp` adalah turunan dari [Clean_your_phone](https://github.com/Mingo07-dev/Clean_your_phone) karya Mingo07-dev, juga [MIT](bersihkan-hp/LICENSE).
