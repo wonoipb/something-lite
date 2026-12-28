@@ -1,7 +1,20 @@
-# Pilihan: semua baris MATI. Hapus tanda # di depan nama paket yang memang tidak Anda pakai.
+# Xiaomi, Redmi, POCO. Dicoba di Redmi Note 14 dan Redmi Note 11.
+# Baris dengan # di depan nama paket itu MATI. Hapus # hanya untuk yang tidak Anda pakai.
 # Data di dalam aplikasi ikut hilang, jadi cadangkan dulu.
 
-# Aplikasi Xiaomi
+# Iklan dan pelacak
+com.miui.msa.global             # MSA, iklan sistem
+com.xiaomi.mipicks              # GetApps, toko aplikasi Xiaomi
+com.xiaomi.glgm                 # Games
+com.miui.android.fashiongallery # Wallpaper Carousel di layar kunci
+com.mi.globalminusscreen        # App Vault, panel di kiri layar utama
+com.miui.analytics              # pelacak
+com.miui.daemon                 # statistik pemakaian
+com.miui.bugreport              # laporan bug
+com.miui.yellowpage             # Yellow Pages
+com.miui.miservice              # Layanan & masukan
+
+# Aplikasi bawaan
 #com.miui.cleaner                       # Pembersih
 #com.miui.videoplayer                   # Mi Video
 #com.miui.player                        # Mi Music
@@ -11,8 +24,9 @@
 #com.miui.huanji                        # Mi Mover
 #com.xiaomi.smarthome                   # Mi Home
 #com.duokan.phone.remotecontroller      # Mi Remote
+#cn.wps.xiaomi.abroad.lite              # WPS penampil dokumen
 #com.android.thememanager               # Themes; menu ganti tema dan wallpaper bisa ikut hilang
-#com.mi.globalbrowser                   # Mi Browser; pasang browser lain dulu, bookmark ikut hilang
+#com.mi.globalbrowser                   # Mi Browser; bookmark ikut hilang
 
 # Sering menolak dihapus: kalau GAGAL, ulangi dengan --nonaktif
 #com.xiaomi.scanner                     # Scanner; pindai QR di Kamera bisa ikut mati
@@ -20,16 +34,3 @@
 #com.miui.weather2                      # Cuaca
 #com.miui.notes                         # Notes; catatan bisa hilang
 #com.android.soundrecorder              # Perekam suara; rekaman bisa hilang
-
-# Aplikasi titipan
-#cn.wps.xiaomi.abroad.lite              # WPS penampil dokumen
-#cn.wps.moffice_eng                     # WPS Office
-#com.linkedin.android
-#com.microsoft.skydrive                 # OneDrive
-
-# Google
-#com.google.android.videos              # Google TV
-#com.google.android.apps.podcasts       # Google Podcasts, layanannya sudah tutup
-#com.google.android.apps.tachyon        # Meet
-#com.google.android.apps.subscriptions.red # Google One
-#com.google.android.apps.chromecast.app # Google Home

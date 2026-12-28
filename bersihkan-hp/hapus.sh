@@ -27,7 +27,13 @@ grep -qx android <<<"$terpasang" || { echo "Daftar aplikasi di HP tidak terbaca,
 echo "HP: $model"
 
 # Komponen sistem yang tidak boleh dihapus, apa pun isi daftarnya.
-lindungi='^(android|com\.android\.(systemui|settings|phone|server\.telecom|providers\..*|vending|packageinstaller|permissioncontroller|shell|networkstack.*|bluetooth|nfc|se|keychain|externalstorage|mtp|location\.fused|ims|mms\.service|webview)|com\.google\.android\.(gms|gsf|webview|packageinstaller|permissioncontroller|ext\.services|ext\.shared|networkstack.*|modulemetadata|providers\.media\.module|ims|setupwizard|documentsui)|com\.samsung\.android\.(knox.*|providers.*)|com\.sec\.android\.app\.launcher|com\.miui\.(home|securitycenter|securitycore)|com\.oplus\.(securitypermission|safecenter)|com\.android\.launcher3?)$'
+lindungi='^(android|.*\.(ims|imsservice|honeyboard)|com\.android\.(systemui|settings|phone|server\.telecom|providers\..*|vending|packageinstaller|permissioncontroller|shell|networkstack.*|bluetooth|nfc|se|keychain|externalstorage|mtp|location\.fused|mms\.service|webview|carrierconfig|stk|wifi.*|vpndialogs|captiveportallogin|cellbroadcast.*|storagemanager|inputdevices|documentsui|managedprovisioning|updater|launcher.*)|com\.google\.android\.(gms|gsf|webview|packageinstaller|permissioncontroller|ext\.services|ext\.shared|networkstack.*|modulemetadata|providers\.media\.module|setupwizard|documentsui|configupdater|captiveportallogin|cellbroadcast.*|syncadapters.*|partnersetup|onetimeinitializer|apps\.restore|apps\.nexuslauncher)|com\.qualcomm\.qti\..*|com\.mediatek.*|com\.samsung\.android\.(knox.*|providers.*|lool|biometrics.*|incallui)|com\.sec\.android\.(app\.launcher|soagent)|com\.wssyncmldm|com\.miui\.(home|securitycenter|securitycore|securityadd|powerkeeper)|com\.mi\.android\.globallauncher|com\.xiaomi\.finddevice|com\.oplus\.(securitypermission|safecenter|battery|athena|ota|romupdate|cota|nrMode)|com\.coloros\.(activation|bootreg)|com\.huawei\.(hwid|android\.launcher)|com\.motorola\.(launcher3|ccc\.ota|android\.providers.*))$'
+
+# Yang sedang dipakai sebagai bawaan juga dilindungi: ganti dulu di Setelan, baru hapus.
+bawaan=$(
+  hp settings get secure default_input_method | cut -d/ -f1 || true
+  for r in HOME DIALER SMS BROWSER; do hp cmd role get-role-holders "android.app.role.$r" | tr ';' '\n' || true; done
+)
 
 ok=0; gagal=0; lewat=0
 while IFS= read -r baris || [ -n "$baris" ]; do
@@ -35,6 +41,7 @@ while IFS= read -r baris || [ -n "$baris" ]; do
   [ -n "$p" ] || continue
   if ! [[ $p =~ ^[A-Za-z0-9_.]+$ ]]; then echo "LEWAT  $p (bukan nama paket)"; lewat=$((lewat + 1)); continue; fi
   if [[ $p =~ $lindungi ]]; then echo "LEWAT  $p (komponen sistem, dilindungi)"; lewat=$((lewat + 1)); continue; fi
+  if grep -qxF "$p" <<<"$bawaan"; then echo "LEWAT  $p (sedang dipakai sebagai aplikasi bawaan, ganti dulu)"; lewat=$((lewat + 1)); continue; fi
   if ! grep -qxF "$p" <<<"$terpasang"; then echo "LEWAT  $p (tidak ada di HP)"; lewat=$((lewat + 1)); continue; fi
   if [ -n "$coba" ]; then echo "AKAN   $p"; ok=$((ok + 1)); continue; fi
   # "|| true": pm keluar dengan kode gagal saat menolak, dan itu tidak boleh menghentikan sisanya.

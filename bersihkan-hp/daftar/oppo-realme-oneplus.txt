@@ -1,0 +1,24 @@
+# Oppo, Realme, OnePlus. BELUM KAMI COBA: diambil dari katalog Clean_your_phone, jadi semuanya mati.
+# Nyalakan sedikit demi sedikit dan pakai --nonaktif dulu.
+# Baris dengan # di depan nama paket itu MATI. Hapus # hanya untuk yang tidak Anda pakai.
+# Data di dalam aplikasi ikut hilang, jadi cadangkan dulu.
+
+# Iklan dan pelacak
+#com.heytap.pictorial                   # majalah layar kunci
+#com.heytap.mcs                         # notifikasi promosi
+#com.heytap.market                      # App Market
+#com.oppo.market                        # App Market versi lama
+#com.heytap.browser                     # browser bawaan
+#com.oplus.statistics.rom               # statistik sistem
+#com.oplus.stdid                        # pengenal iklan
+#com.oplus.crashbox                     # laporan masalah
+#com.oplus.logkit                       # pengumpul log
+
+# Aplikasi bawaan
+#com.heytap.music                       # Musik
+#com.coloros.video                      # Video
+#com.heytap.themestore                  # Theme Store
+#com.nearme.themestore                  # Theme Store versi lama
+#com.oplus.games                        # Game Space
+#com.coloros.childrenspace              # Kids Space
+#com.oppo.operationManual               # buku panduan

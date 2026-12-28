@@ -1,0 +1,28 @@
+# Samsung Galaxy. Dicoba di Galaxy S24 FE.
+# Untuk Samsung pakai --nonaktif, supaya semuanya mudah dikembalikan.
+# Baris dengan # di depan nama paket itu MATI. Hapus # hanya untuk yang tidak Anda pakai.
+# Data di dalam aplikasi ikut hilang, jadi cadangkan dulu.
+
+# Saran, promosi, dan laporan
+com.samsung.android.app.tips            # Tips
+com.samsung.android.mapsagent           # rekomendasi aplikasi
+com.samsung.android.ipsgeofence         # saran berbasis lokasi
+com.samsung.android.dqagent             # laporan kualitas perangkat
+com.sec.android.diagmonagent            # laporan diagnostik
+
+# Bixby
+#com.samsung.android.bixby.agent
+#com.samsung.android.bixby.wakeup
+#com.samsung.android.bixbyvision.framework
+
+# Aplikasi bawaan
+#com.samsung.android.voc                # Samsung Members
+#com.samsung.android.aremoji            # Avatar Galaxy
+#com.sec.android.app.kidshome           # Samsung Kids
+#com.samsung.android.kidsinstaller      # pemasang Samsung Kids
+#com.samsung.android.drivingplus        # laporan mengemudi
+#com.samsung.android.app.watchmanager   # Galaxy Wearable; perlu untuk Galaxy Watch dan Buds
+#com.samsung.android.oneconnect         # SmartThings
+#com.sec.android.app.shealth            # Samsung Health
+#com.sec.android.easyMover              # Smart Switch
+#com.sec.android.app.samsungapps        # Galaxy Store; aplikasi Samsung tidak diperbarui lagi

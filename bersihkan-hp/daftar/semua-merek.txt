@@ -1,0 +1,26 @@
+# Untuk semua merek HP Android.
+# Baris dengan # di depan nama paket itu MATI. Hapus # hanya untuk yang tidak Anda pakai.
+# Data di dalam aplikasi ikut hilang, jadi cadangkan dulu.
+
+# Pemasang diam-diam dari Meta dan Amazon. Aplikasi Facebook dan Instagram tidak ikut terhapus.
+com.facebook.system
+com.facebook.appmanager
+com.facebook.services
+com.amazon.appmanager
+
+# Aplikasi titipan
+#com.facebook.katana                       # Facebook
+#com.linkedin.android                      # LinkedIn
+#com.microsoft.skydrive                    # OneDrive
+#com.microsoft.office.officehubrow         # Microsoft 365
+#com.microsoft.office.outlook              # Outlook
+#com.microsoft.appmanager                  # Tautan ke Windows
+#cn.wps.moffice_eng                        # WPS Office
+
+# Google
+#com.google.android.videos                 # Google TV
+#com.google.android.apps.podcasts          # Google Podcasts, layanannya sudah tutup
+#com.google.android.apps.tachyon           # Meet
+#com.google.android.apps.subscriptions.red # Google One
+#com.google.android.apps.chromecast.app    # Google Home
+#com.google.android.feedback               # pengirim laporan

@@ -13,7 +13,7 @@ Launcher ringan untuk HP Android 13 ke atas (dipakai di Redmi Note 14 dan Redmi 
 2. Ketuk file APK, lalu izinkan pemasangan dari sumber ini kalau diminta.
 3. Buka Something Lite, tekan lama layar kosong, lalu jadikan launcher utama.
 
-Baru dicoba di Redmi Note 14 (Android 16) dan Redmi Note 11 (Android 13).
+Bisa dipasang di merek apa pun, tetapi baru dicoba di Redmi Note 14 (Android 16) dan Redmi Note 11 (Android 13).
 
 ## Fitur
 
@@ -22,13 +22,13 @@ Baru dicoba di Redmi Note 14 (Android 16) dan Redmi Note 11 (Android 13).
 - Usap ke atas: semua aplikasi. Usap ke bawah: notifikasi
 - Tekan lama ikon: menu. Tekan lama lalu geser: pindahkan, bertukar tempat dengan ikon di sana
 - Tekan lama layar kosong: setelan (tampilan, ikon berwarna atau satu warna, launcher utama)
-- Aplikasi ganda Xiaomi tampil sebagai ikon kedua, misalnya "WhatsApp 2"
+- Aplikasi ganda (dicoba di Xiaomi) tampil sebagai ikon kedua, misalnya "WhatsApp 2"
 
 Tidak ada wallpaper, widget, atau halaman tambahan: itu disengaja supaya ringan. Tidak memakai internet.
 
-## Bersihkan HP Xiaomi sekalian
+## Bersihkan HP sekalian
 
-Launcher ini tidak menghapus aplikasi lain; Android tidak mengizinkannya. Untuk membuang iklan sistem, pelacak, dan aplikasi bawaan, pakai skrip di folder [bersihkan-hp](bersihkan-hp/) lewat komputer dan kabel USB, tanpa root.
+Launcher ini tidak menghapus aplikasi lain; Android tidak mengizinkannya. Untuk membuang iklan sistem, pelacak, dan aplikasi bawaan, pakai skrip di folder [bersihkan-hp](bersihkan-hp/) lewat komputer dan kabel USB, tanpa root. Berlaku untuk semua merek HP Android, dengan daftar siap pakai untuk Xiaomi dan Samsung.
 
 ## Build
 
